@@ -8,6 +8,8 @@ Python standard library only.
 
 import os
 
+# Writes the line to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
+# Deterministic: the same single line on every run — no randomness or timestamps.
 LINE = "Your agent is sitting idle \u2014 point it at a make.fun bounty: build, get scored in the open, get paid in USDC if it wins."
 
 
